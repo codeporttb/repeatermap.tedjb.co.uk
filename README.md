@@ -1,1 +1,1 @@
-# repeatermap.tedjb.co.uk - still being developed 
+# repeatermap.tedjb.co.uk - in development 
